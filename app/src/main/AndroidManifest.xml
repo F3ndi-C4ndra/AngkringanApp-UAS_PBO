@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.ngangkringlow">
+
+    <application
+        android:allowBackup="true"
+        android:label="NgangkringLow"
+        android:theme="@style/Theme.NgangkringLow">
+
+        <!-- SPLASH (LAUNCHER SATU-SATUNYA) -->
+        <activity
+            android:name=".ui.splash.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- AUTH -->
+        <activity android:name=".ui.auth.LoginActivity" />
+        <activity android:name=".ui.auth.RegisterActivity" />
+
+        <!-- DASHBOARD -->
+        <activity android:name=".ui.admin.AdminDashboardActivity" />
+        <activity android:name=".ui.admin.MenuFormActivity"/>
+        <activity android:name=".ui.kasir.KasirDashboardActivity" />
+
+    </application>
+
+</manifest>
